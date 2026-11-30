@@ -1,16 +1,93 @@
-## Hi there 👋
+# 👋 Hi, I'm Mahsam Rasool
 
-<!--
-**mahsamrasool/mahsamrasool** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💼 Power BI Developer | Business Intelligence Specialist
 
-Here are some ideas to get you started:
+**Transforming Complex Data into Actionable Business Insights.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Power BI Developer with **3.5+ years of experience** in developing interactive dashboards, enterprise reporting solutions, and data-driven analytics.
+
+Specialized in **Microsoft Power BI, DAX, Power Query, SQL, and Data Modeling**, delivering scalable BI solutions across Manufacturing, Finance, Healthcare, Sales, and Human Resources.
+
+---
+
+## 🛠️ Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Business Intelligence | Power BI, Power BI Service, Excel |
+| Data Analytics | DAX, SQL, Power Query |
+| Database | SQL Server, MySQL |
+| Data Engineering | ETL, Data Transformation, Data Modeling |
+| Administration | Power BI Gateway, Scheduled Refresh, RLS |
+| Visualization | Interactive Dashboards, HTML, CSS |
+
+---
+
+## 📊 Featured Power BI Projects
+
+### 01. Textile Manufacturing Dashboard
+**Production Analytics | Operational Excellence | KPI Monitoring**
+
+- Production Output and Plan Attainment
+- Machine Utilization and Quality Analysis
+- Department-wise and Product-wise Production
+- First Pass Quality, Defect Rate and Delivery KPIs
+
+[🔗 View Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiNDM1ZjVjZTktZWNhMC00OGEyLWE4MzktODEzZDYwNzcyMjFiIiwidCI6ImJlZWM3ZThhLTVjMjMtNDlkMi1hMjcyLTEyYjcxZGM1NjFhYiIsImMiOjl9)
+
+### 02. Finance & Budget Command Center
+**Financial Analytics | Budget Control | Profitability**
+
+- Revenue, Profit and COGS Analysis
+- Actual vs Budget and Variance Analysis
+- Product and Segment Performance
+- Financial KPIs and Forecasting
+
+[🔗 View Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiM2U5ZWIyMTAtNDAzNC00N2IzLWI0NzYtYWI2ZjZjMTEzZWVhIiwidCI6ImJlZWM3ZThhLTVjMjMtNDlkMi1hMjcyLTEyYjcxZGM1NjFhYiIsImMiOjl9)
+
+### 03. Medical & Healthcare Analytics
+**Client Registration | Engagement | Client Utilization**
+
+- Client Registration and Weekly Trends
+- Client Stages and Assessment Completion
+- Purchases and Engagement Trends
+- Appointment Booking Analysis
+
+[🔗 View Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiMzcwMWY2M2UtOWVhYi00MDQxLWIyNDctNDUwN2Q3NmVlOWI0IiwidCI6ImJlZWM3ZThhLTVjMjMtNDlkMi1hMjcyLTEyYjcxZGM1NjFhYiIsImMiOjl9)
+
+### 04. Human Resources Dashboard
+**Workforce Analytics | Recruitment | Hiring Trends**
+
+- New Hires by Employment Type
+- Gender and Age Group Analysis
+- Monthly Recruitment Trends
+- Regional and Group-wise Workforce Analysis
+
+[🔗 View Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiZWQzOGViODktZTEyNy00NDI5LTllZWQtOWM0OTViZjJjYWY0IiwidCI6ImJlZWM3ZThhLTVjMjMtNDlkMi1hMjcyLTEyYjcxZGM1NjFhYiIsImMiOjl9)
+
+---
+
+## 💻 Professional Expertise
+
+- Advanced DAX Development
+- Data Modeling and Relationship Design
+- Power Query and ETL Development
+- SQL Query Optimization
+- Row-Level Security (RLS)
+- Power BI Service and Gateway
+- Dashboard Performance Optimization
+- Business KPI Development
+
+---
+
+## 🌐 Connect With Me
+
+📧 **Email:** [mahsamrasool13@gmail.com](mailto:mahsamrasool13@gmail.com)
+
+💼 **LinkedIn:** [Mahsam Rasool](https://www.linkedin.com/in/mahsamrasool13)
+
+📊 **Power BI Portfolio:** [Explore My Projects](https://github.com/mahsamrasool/Power-BI-Reports)
+
+---
+
+*Turning Data into Decisions. Turning Insights into Impact.*
