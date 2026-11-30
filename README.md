@@ -39,9 +39,10 @@ Specialized in **Microsoft Power BI, DAX, Power Query, SQL, and Data Modeling**,
 [🔗 View Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiNDM1ZjVjZTktZWNhMC00OGEyLWE4MzktODEzZDYwNzcyMjFiIiwidCI6ImJlZWM3ZThhLTVjMjMtNDlkMi1hMjcyLTEyYjcxZGM1NjFhYiIsImMiOjl9)
 
 ### 02. Finance & Budget Command Center
-**Financial Analytics | Budget Control | Profitability**
 
 <img src="https://raw.githubusercontent.com/mahsamrasool/Power-BI-Reports/main/finance-dashboard.png.png" width="900">
+
+**Financial Analytics | Budget Control | Profitability**
 
 - Revenue, Profit and COGS Analysis
 - Actual vs Budget and Variance Analysis
@@ -51,9 +52,10 @@ Specialized in **Microsoft Power BI, DAX, Power Query, SQL, and Data Modeling**,
 [🔗 View Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiM2U5ZWIyMTAtNDAzNC00N2IzLWI0NzYtYWI2ZjZjMTEzZWVhIiwidCI6ImJlZWM3ZThhLTVjMjMtNDlkMi1hMjcyLTEyYjcxZGM1NjFhYiIsImMiOjl9)
 
 ### 03. Medical & Healthcare Analytics
-**Client Registration | Engagement | Client Utilization**
 
 <img src="https://raw.githubusercontent.com/mahsamrasool/Power-BI-Reports/main/medical-dashboard.png.png" width="900">
+
+**Client Registration | Engagement | Client Utilization**
 
 - Client Registration and Weekly Trends
 - Client Stages and Assessment Completion
@@ -63,9 +65,10 @@ Specialized in **Microsoft Power BI, DAX, Power Query, SQL, and Data Modeling**,
 [🔗 View Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiMzcwMWY2M2UtOWVhYi00MDQxLWIyNDctNDUwN2Q3NmVlOWI0IiwidCI6ImJlZWM3ZThhLTVjMjMtNDlkMi1hMjcyLTEyYjcxZGM1NjFhYiIsImMiOjl9)
 
 ### 04. Human Resources Dashboard
-**Workforce Analytics | Recruitment | Hiring Trends**
 
 <img src="https://raw.githubusercontent.com/mahsamrasool/Power-BI-Reports/main/hr-dashboard.png.png" width="900">
+
+**Workforce Analytics | Recruitment | Hiring Trends**
 
 - New Hires by Employment Type
 - Gender and Age Group Analysis
