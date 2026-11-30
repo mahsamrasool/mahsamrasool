@@ -124,17 +124,4 @@ Specialized in **Microsoft Power BI, DAX, Power Query, SQL, and Data Modeling**,
 📊 **Power BI Portfolio:** [Explore My Projects](https://github.com/mahsamrasool/Power-BI-Reports)
 
 ---
-
-## 📈 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mahsamrasool&show_icons=true&theme=default&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahsamrasool&layout=compact&theme=default&hide_border=true" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=mahsamrasool&theme=default&hide_border=true" width="70%"/>
-</p>
-
----
 *Turning Data into Decisions. Turning Insights into Impact.*
