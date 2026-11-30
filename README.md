@@ -40,6 +40,8 @@ Specialized in **Microsoft Power BI, DAX, Power Query, SQL, and Data Modeling**,
 ### 02. Finance & Budget Command Center
 **Financial Analytics | Budget Control | Profitability**
 
+<img src="https://raw.githubusercontent.com/mahsamrasool/Power-BI-Reports/main/finance-dashboard.png.png" width="900">
+
 - Revenue, Profit and COGS Analysis
 - Actual vs Budget and Variance Analysis
 - Product and Segment Performance
@@ -50,6 +52,8 @@ Specialized in **Microsoft Power BI, DAX, Power Query, SQL, and Data Modeling**,
 ### 03. Medical & Healthcare Analytics
 **Client Registration | Engagement | Client Utilization**
 
+<img src="https://raw.githubusercontent.com/mahsamrasool/Power-BI-Reports/main/medical-dashboard.png.png" width="900">
+
 - Client Registration and Weekly Trends
 - Client Stages and Assessment Completion
 - Purchases and Engagement Trends
@@ -59,6 +63,8 @@ Specialized in **Microsoft Power BI, DAX, Power Query, SQL, and Data Modeling**,
 
 ### 04. Human Resources Dashboard
 **Workforce Analytics | Recruitment | Hiring Trends**
+
+<img src="https://raw.githubusercontent.com/mahsamrasool/Power-BI-Reports/main/hr-dashboard.png.png" width="900">
 
 - New Hires by Employment Type
 - Gender and Age Group Analysis
