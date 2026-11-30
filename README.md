@@ -26,9 +26,10 @@ Specialized in **Microsoft Power BI, DAX, Power Query, SQL, and Data Modeling**,
 ## 📊 Featured Power BI Projects
 
 ### 01. Textile Manufacturing Dashboard
-**Production Analytics | Operational Excellence | KPI Monitoring**
 
 <img src="https://raw.githubusercontent.com/mahsamrasool/Power-BI-Reports/main/textile-dashboard.png.png" width="900">
+
+**Production Analytics | Operational Excellence | KPI Monitoring**
 
 - Production Output and Plan Attainment
 - Machine Utilization and Quality Analysis
