@@ -1,3 +1,4 @@
+
 # 👋 Hi, I'm Mahsam Rasool
 
 ### 💼 Power BI Developer | Business Intelligence Specialist
@@ -38,6 +39,8 @@ Specialized in **Microsoft Power BI, DAX, Power Query, SQL, and Data Modeling**,
 
 [🔗 View Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiNDM1ZjVjZTktZWNhMC00OGEyLWE4MzktODEzZDYwNzcyMjFiIiwidCI6ImJlZWM3ZThhLTVjMjMtNDlkMi1hMjcyLTEyYjcxZGM1NjFhYiIsImMiOjl9)
 
+---
+
 ### 02. Finance & Budget Command Center
 
 <img src="https://raw.githubusercontent.com/mahsamrasool/Power-BI-Reports/main/finance-dashboard.png.png" width="900">
@@ -50,6 +53,8 @@ Specialized in **Microsoft Power BI, DAX, Power Query, SQL, and Data Modeling**,
 - Financial KPIs and Forecasting
 
 [🔗 View Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiM2U5ZWIyMTAtNDAzNC00N2IzLWI0NzYtYWI2ZjZjMTEzZWVhIiwidCI6ImJlZWM3ZThhLTVjMjMtNDlkMi1hMjcyLTEyYjcxZGM1NjFhYiIsImMiOjl9)
+
+---
 
 ### 03. Medical & Healthcare Analytics
 
@@ -64,18 +69,27 @@ Specialized in **Microsoft Power BI, DAX, Power Query, SQL, and Data Modeling**,
 
 [🔗 View Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiMzcwMWY2M2UtOWVhYi00MDQxLWIyNDctNDUwN2Q3NmVlOWI0IiwidCI6ImJlZWM3ZThhLTVjMjMtNDlkMi1hMjcyLTEyYjcxZGM1NjFhYiIsImMiOjl9)
 
-### 04. Human Resources Dashboard
+---
 
-<img src="https://raw.githubusercontent.com/mahsamrasool/Power-BI-Reports/main/hr-dashboard.png.png" width="900">
+### 04. Time & Attendance Portal
 
-**Workforce Analytics | Recruitment | Hiring Trends**
+<img src="https://raw.githubusercontent.com/mahsamrasool/Power-BI-Reports/main/attendance.png" width="900">
 
-- New Hires by Employment Type
-- Gender and Age Group Analysis
-- Monthly Recruitment Trends
-- Regional and Group-wise Workforce Analysis
+**Employee Self-Service | Attendance Tracking | Leave Management**
 
-[🔗 View Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiZWQzOGViODktZTEyNy00NDI5LTllZWQtOWM0OTViZjJjYWY0IiwidCI6ImJlZWM3ZThhLTVjMjMtNDlkMi1hMjcyLTEyYjcxZGM1NjFhYiIsImMiOjl9)
+An interactive Time & Attendance Portal designed to provide employees with visibility into attendance records, leave balances, approved leaves, and payroll deductions.
+
+- Track daily employee attendance, including check-in, check-out, and attendance status.
+- Monitor Casual Leave, Earned Leave, and Half Pay Leave balances.
+- View approved leave requests, categories, dates, and durations.
+- Monitor late arrivals and attendance records.
+- Review employee deductions, including taxes, provident fund, and other payroll components.
+- Provide centralized access to employee profile and employment information.
+- Manage employee activities through an integrated To-Do List.
+
+**Technologies:** Power BI, DAX, Power Query, HTML & CSS
+
+[🔗 View Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiMDA0MjJkNWEtNjMxNi00ZDdjLThiZjEtZjk1NTA4YWJiMGIxIiwidCI6ImJlZWM3ZThhLTVjMjMtNDlkMi1hMjcyLTEyYjcxZGM1NjFhYiIsImMiOjl9)
 
 ---
 
@@ -102,6 +116,7 @@ Specialized in **Microsoft Power BI, DAX, Power Query, SQL, and Data Modeling**,
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
+
 ## 💻 Professional Expertise
 
 - Advanced DAX Development
@@ -124,4 +139,6 @@ Specialized in **Microsoft Power BI, DAX, Power Query, SQL, and Data Modeling**,
 📊 **Power BI Portfolio:** [Explore My Projects](https://github.com/mahsamrasool/Power-BI-Reports)
 
 ---
+
 *Turning Data into Decisions. Turning Insights into Impact.*
+
